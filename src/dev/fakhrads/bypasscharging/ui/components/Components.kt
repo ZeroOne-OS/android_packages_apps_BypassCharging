@@ -67,6 +67,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.ToggleButton
 import androidx.compose.material3.ToggleButtonDefaults
+import androidx.compose.material3.ToggleButtonShapes
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
@@ -836,7 +837,7 @@ fun FloatingNavToolbar(
                         checkedContainerColor = colors.primary,
                         checkedContentColor = colors.onPrimary
                     ),
-                    shapes = ToggleButtonDefaults.shapes(CircleShape, CircleShape, CircleShape),
+                    shapes = ToggleButtonShapes(CircleShape, CircleShape, CircleShape),
                     modifier = Modifier.height(56.dp)
                 ) {
                     Row(
